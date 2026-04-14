@@ -1,0 +1,23 @@
+h1{
+    color:rgba(0, 0, 255, 1);
+    background-color: grey;
+    font-family: sans-serif,Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+}
+
+
+footer{
+    background-color: rgba(0, 0, 255, 0.8);
+    text-align: center;
+}
+
+.infopersonal h2 {
+    font-size: 25px;
+    background-color: grey;
+    color: rgba(0, 0, 255, 1);
+}
+
+.lista{
+    font-size:18px;
+    font-weight: bold;
+}
